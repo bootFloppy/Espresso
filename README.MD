@@ -1,6 +1,5 @@
 <h1 align="center">Espresso</h1>
 
 > [!IMPORTANT]
-> This is a W.I.P remake of my original [Espresso](https://github.com/bootFloppy/Espresso-legacy) bot, and may be lacking in features.
->
-> though the original definately is unfinished as hell so not a lot will have to be remade.
+> This bot is currently in a work in progress state and may be severely unfinished (depending on what feature is used.), 
+> any new planned features may take a while to be added so please be patient.
