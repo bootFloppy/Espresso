@@ -20,7 +20,9 @@ for (const folder of commandFolders) {
 		const filePath = path.join(commandsPath, file);
 		const command = require(filePath);
 		if ('data' in command && 'execute' in command) {
+			//console.log(command.data.name) something something
 			commands.push(command.data.toJSON());
+			//console.log(commands) something something
 		} else {
 			console.log(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`);
 		}
@@ -37,7 +39,7 @@ const rest = new REST().setToken(process.env.DISCORD_TOKEN);
 
 		// The put method is used to fully refresh all commands in the guild with the current set
 		const data = await rest.put(
-			Routes.applicationCommands(process.env.CLIENTID),
+			Routes.applicationGuildCommands(process.env.CLIENTID, process.env.TEST_SERVER),
 			{ body: commands },
 		);
 
